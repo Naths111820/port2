@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leo Castro | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <h2 class="logo">Leo Castro</h2>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-content">
+    <img src="pic.jpg" class="profile">
+    <h1>Leo Castro</h1>
+    <p>P6 Diatagon Lianga Surigao del Sur</p>
+    <button onclick="scrollProjects()">Explore Work</button>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <h2>About Me</h2>
+  <p>
+   I am a Computer Science student who doesn’t always love coding,
+    but I enjoy learning and improving my skills. I love playing basketball, 
+    online games, and going on adventures because they help me relax, stay active, 
+    and explore new experiences. I believe in learning at my own pace, 
+    growing through challenges, and enjoying the journey.
+  </p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <h2>Projects</h2>
+
+  <div class="grid">
+    <div class="glass" onclick="openModal('m1')">Intermediate Programming</div>
+    <div class="glass" onclick="openModal('m2')">Multimedia</div>
+    <div class="glass" onclick="openModal('m3')">Embedded Systems</div>
+    <div class="glass" onclick="openModal('m4')">Art Apprecition</div>
+    <div class="glass" onclick="openModal('m5')">NSTP1</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <h2>Contact</h2>
+  <p>Email: leoreycastro02@gmail.com</p>
+  <p>Phone: 09260439479</p>
+</section>
+
+<!-- MODALS -->
+<div id="m1" class="modal"><span onclick="closeModal('m1')">&times;</span><img src="ip1.jpg">><img src="ip2.jpg"></div>
+<div id="m2" class="modal"><span onclick="closeModal('m2')">&times;</span><img src="m1.jpg"><img src="m2.jpg"><img src="m3.jpg"></div>
+<div id="m3" class="modal"><span onclick="closeModal('m3')">&times;</span><img src="embedded1.jpg"><img src="embedded2.jpg"><img src="embedded3.jpg"></div>
+<div id="m4" class="modal"><span onclick="closeModal('m4')">&times;</span><img src="ap1.jpg"><img src="ap2.jpg"><img src="ap3.jpg"></div>
+<div id="m5" class="modal"><span onclick="closeModal('m5')">&times;</span><img src="n1.jpg"><img src="n2.jpg"></div>
+<footer>© 2026 Leo Castro</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
